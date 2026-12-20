@@ -1,0 +1,96 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - DHA Properties</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">DHA <span>PROPERTIES</span></div>
+        <div class="nav-links">
+            <a href="{% url 'index' %}">Home</a>
+            <a href="{% url 'about' %}">About Us</a>
+            <a href="{% url 'contact' %}">Contact</a>
+        </div>
+    </div>
+
+    <div class="page-banner">
+        <h1>Contact Us</h1>
+        <p>We Are Here To Help You</p>
+    </div>
+
+    <div class="section">
+        <img src="{% static 'dha.jpg' %}" class="wide-img" alt="DHA Bahawalpur">
+
+        <div class="contact-info">
+            <div class="info-card">
+                <h3>Office Address</h3>
+                <p>Main Boulevard,<br>DHA Bahawalpur, Punjab</p>
+            </div>
+            <div class="info-card">
+                <h3>Phone</h3>
+                <p>0300-1234567<br>WhatsApp: 0301-7654321</p>
+            </div>
+            <div class="info-card">
+                <h3>Email</h3>
+                <p>info@dhaproperties.pk</p>
+            </div>
+            <div class="info-card">
+                <h3>Office Timing</h3>
+                <p>Monday to Saturday<br>9 AM to 8 PM</p>
+            </div>
+        </div>
+
+        <div class="section-sub">Find Us</div>
+        <h2 class="section-title">Our Location on Map</h2>
+        <div class="gold-line"></div>
+
+        <iframe class="map-frame" src="https://maps.google.com/maps?q=DHA%20Bahawalpur&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+        <div class="section-sub">Send a Message</div>
+        <h2 class="section-title">Write To Us</h2>
+        <div class="gold-line"></div>
+
+        <div class="form-wrap">
+            <form method="post">
+                {% csrf_token %}
+                <label>Your Name</label>
+                <input type="text" name="name" placeholder="Enter your name" required>
+
+                <label>Phone Number</label>
+                <input type="text" name="phone" placeholder="03XX-XXXXXXX" required>
+
+                <label>Your Message</label>
+                <textarea name="message" rows="4" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-cols">
+            <div>
+                <div class="logo">DHA <span>PROPERTIES</span></div>
+                <p>Premium plots and houses<br>in DHA Bahawalpur only.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="{% url 'index' %}">Home</a>
+                <a href="{% url 'about' %}">About Us</a>
+                <a href="{% url 'contact' %}">Contact</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Main Boulevard, DHA Bahawalpur</p>
+                <p>Phone: 0300-1234567</p>
+                <p>Email: info@dhaproperties.pk</p>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 DHA Properties, Bahawalpur. All rights reserved.</div>
+    </div>
+
+</body>
+</html>

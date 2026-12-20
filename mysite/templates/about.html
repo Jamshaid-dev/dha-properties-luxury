@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - DHA Properties</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">DHA <span>PROPERTIES</span></div>
+        <div class="nav-links">
+            <a href="{% url 'index' %}">Home</a>
+            <a href="{% url 'about' %}">About Us</a>
+            <a href="{% url 'contact' %}">Contact</a>
+        </div>
+    </div>
+
+    <div class="page-banner">
+        <h1>About Us</h1>
+        <p>DHA Properties &middot; Bahawalpur</p>
+    </div>
+
+    <div class="section">
+        <img src="{% static 'office.jpg' %}" class="wide-img" alt="DHA Properties Office">
+
+        <div class="box">
+            <p>DHA Properties is a small real estate company in Bahawalpur. We only buy and sell plots and houses in DHA Bahawalpur. We do not work in any other area, that is why we know the prices and locations of DHA Bahawalpur very well.</p>
+            <p style="margin-top:16px;">Our team helps families find a safe and good home in DHA Bahawalpur. DHA Bahawalpur is a beautiful and secure area with wide roads, parks, schools and markets. It is the best place to live and invest in Bahawalpur.</p>
+
+            <h2 style="margin-top:38px;">Our Services</h2>
+            <ul>
+                <li>Buying and selling of plots in DHA Bahawalpur</li>
+                <li>Buying and selling of houses in DHA Bahawalpur</li>
+                <li>Free advice about investment in DHA Bahawalpur</li>
+                <li>Help in transfer and complete paperwork</li>
+            </ul>
+
+            <h2 style="margin-top:38px;">Why Invest in DHA Bahawalpur?</h2>
+            <p>The prices of plots in DHA Bahawalpur are increasing every year. Many people buy plots here for investment and sell them later at a good profit. It is also a safe place for families because of security, parks, schools and clean environment. If you want to build your own house or invest your money, DHA Bahawalpur is a good choice.</p>
+            <p style="margin-top:16px;">Our office is open Monday to Saturday, 9 AM to 8 PM. You can visit us any time for free advice. Your dream home in DHA Bahawalpur is waiting for you.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-cols">
+            <div>
+                <div class="logo">DHA <span>PROPERTIES</span></div>
+                <p>Premium plots and houses<br>in DHA Bahawalpur only.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="{% url 'index' %}">Home</a>
+                <a href="{% url 'about' %}">About Us</a>
+                <a href="{% url 'contact' %}">Contact</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Main Boulevard, DHA Bahawalpur</p>
+                <p>Phone: 0300-1234567</p>
+                <p>Email: info@dhaproperties.pk</p>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 DHA Properties, Bahawalpur. All rights reserved.</div>
+    </div>
+
+</body>
+</html>

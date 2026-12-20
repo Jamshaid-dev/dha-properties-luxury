@@ -1,0 +1,196 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DHA Properties - Luxury Plots and Houses in DHA Bahawalpur</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">DHA <span>PROPERTIES</span></div>
+        <div class="nav-links">
+            <a href="{% url 'index' %}">Home</a>
+            <a href="{% url 'about' %}">About Us</a>
+            <a href="{% url 'contact' %}">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="tagline">DHA Bahawalpur &middot; Premium Real Estate</div>
+        <h1>Own Your Dream Plot in DHA Bahawalpur</h1>
+        <p>Exclusive verified plots and luxury houses in the most prestigious address of Bahawalpur.</p>
+        <a href="#form" class="btn">Book a Private Visit</a>
+        <div class="hero-stats">
+            <div><div class="num">500+</div><div class="label">Plots Sold</div></div>
+            <div><div class="num">300+</div><div class="label">Happy Families</div></div>
+            <div><div class="num">10+</div><div class="label">Years of Trust</div></div>
+        </div>
+    </div>
+
+    <!-- Plots and Houses -->
+    <div class="section">
+        <div class="section-sub">Featured Listings</div>
+        <h2 class="section-title">Available Plots and Houses</h2>
+        <div class="gold-line"></div>
+
+        <div class="cards">
+            <div class="card">
+                <div class="img-wrap"><span class="badge">For Sale</span><img src="{% static 'plot1.jpg' %}" alt="10 Marla Plot"></div>
+                <div class="card-body">
+                    <h3>10 Marla Plot</h3>
+                    <p class="location">Sector A, DHA Bahawalpur</p>
+                    <p class="price">Rs. 85 Lakh</p>
+                    <a href="#form" class="btn">I am Interested</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrap"><span class="badge">For Sale</span><img src="{% static 'house1.jpg' %}" alt="5 Marla House"></div>
+                <div class="card-body">
+                    <h3>5 Marla House</h3>
+                    <p class="location">Sector B, DHA Bahawalpur</p>
+                    <p class="price">Rs. 1.6 Crore</p>
+                    <a href="#form" class="btn">I am Interested</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrap"><span class="badge">Luxury</span><img src="{% static 'house2.jpg' %}" alt="1 Kanal House"></div>
+                <div class="card-body">
+                    <h3>1 Kanal House</h3>
+                    <p class="location">Sector C, DHA Bahawalpur</p>
+                    <p class="price">Rs. 3.5 Crore</p>
+                    <a href="#form" class="btn">I am Interested</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Information -->
+    <div class="section">
+        <div class="section-sub">Discover</div>
+        <h2 class="section-title">About DHA Bahawalpur</h2>
+        <div class="gold-line"></div>
+
+        <div class="box">
+            <p>DHA Bahawalpur is a modern housing society in Bahawalpur, Punjab. It is located near the city and is famous for its wide roads, green parks and secure environment. Many families are shifting here because it has all facilities in one place.</p>
+            <ul>
+                <li>Wide carpeted roads and underground electricity</li>
+                <li>Parks, playgrounds and a big mosque in every sector</li>
+                <li>Schools, hospital and commercial markets inside DHA</li>
+                <li>24 hours security with gated entry</li>
+                <li>Plot sizes: 5 Marla, 10 Marla and 1 Kanal</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <h2>Why Choose DHA Properties?</h2>
+            <ul>
+                <li>We work only in DHA Bahawalpur, so we know every sector and street.</li>
+                <li>100% verified plots and houses, no fraud, clear documents.</li>
+                <li>Best market prices for buyers and sellers.</li>
+                <li>Free site visit with our team, any day of the week.</li>
+                <li>Complete help in transfer and paperwork.</li>
+            </ul>
+        </div>
+
+        <div class="section-sub">Investment Guide</div>
+        <h2 class="section-title">Plot Prices in DHA Bahawalpur</h2>
+        <div class="gold-line"></div>
+
+        <table>
+            <tr>
+                <th>Plot Size</th>
+                <th>Sector</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>5 Marla</td>
+                <td>Sector B</td>
+                <td>Rs. 45 Lakh</td>
+            </tr>
+            <tr>
+                <td>10 Marla</td>
+                <td>Sector A</td>
+                <td>Rs. 85 Lakh</td>
+            </tr>
+            <tr>
+                <td>1 Kanal</td>
+                <td>Sector C</td>
+                <td>Rs. 1.5 Crore</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Form -->
+    <div class="section" id="form">
+        <div class="section-sub">Get in Touch</div>
+        <h2 class="section-title">Fill This Form, We Will Call You</h2>
+        <div class="gold-line"></div>
+
+        <div class="form-wrap">
+            <form method="post">
+                {% csrf_token %}
+                <label>Your Name</label>
+                <input type="text" name="name" placeholder="Enter your name" required>
+
+                <label>Phone Number</label>
+                <input type="text" name="phone" placeholder="03XX-XXXXXXX" required>
+
+                <label>I Want To</label>
+                <select name="purpose">
+                    <option value="buy_plot">Buy a Plot</option>
+                    <option value="buy_house">Buy a House</option>
+                    <option value="sell_plot">Sell My Plot</option>
+                    <option value="sell_house">Sell My House</option>
+                </select>
+
+                <label>Your Budget</label>
+                <input type="text" name="budget" placeholder="Example: 80 Lakh">
+
+                <label>Your Message</label>
+                <textarea name="message" rows="3" placeholder="Write your message"></textarea>
+
+                <button type="submit" class="btn">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Us -->
+    <div class="section">
+        <div class="section-sub">Who We Are</div>
+        <h2 class="section-title">About Us</h2>
+        <div class="gold-line"></div>
+
+        <div class="box">
+            <p>DHA Properties is a small real estate company in Bahawalpur. We only buy and sell plots and houses in DHA Bahawalpur. We do not work in any other area, that is why we know the prices and locations of DHA Bahawalpur very well.</p>
+            <p style="margin-top:16px;">Our team helps families find a safe and good home in DHA Bahawalpur. Visit our office at Main Boulevard, DHA Bahawalpur, or call us at 0300-1234567. Your dream home in DHA Bahawalpur is waiting for you.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-cols">
+            <div>
+                <div class="logo">DHA <span>PROPERTIES</span></div>
+                <p>Premium plots and houses<br>in DHA Bahawalpur only.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="{% url 'index' %}">Home</a>
+                <a href="{% url 'about' %}">About Us</a>
+                <a href="{% url 'contact' %}">Contact</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Main Boulevard, DHA Bahawalpur</p>
+                <p>Phone: 0300-1234567</p>
+                <p>Email: info@dhaproperties.pk</p>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 DHA Properties, Bahawalpur. All rights reserved.</div>
+    </div>
+
+</body>
+</html>
